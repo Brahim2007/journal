@@ -273,8 +273,17 @@ function renderRow(c, now, index) {
 
   const tdIndex = el('td', 'cell-indexing');
   const indexText = c.indexing || 'غير محدد';
-  tdIndex.textContent = indexText.length > 46 ? indexText.slice(0, 46) + '…' : indexText;
-  if (c.indexing) tdIndex.title = c.indexing;
+  if (c.indexing && /scopus/i.test(c.indexing)) {
+    const logo = el('img', 'indexing-logo');
+    logo.src = 'scopus-logo.png';
+    logo.alt = 'Scopus';
+    logo.loading = 'lazy';
+    logo.title = indexText;
+    tdIndex.append(logo);
+  } else {
+    tdIndex.textContent = indexText.length > 46 ? indexText.slice(0, 46) + '…' : indexText;
+    if (c.indexing) tdIndex.title = c.indexing;
+  }
   tr.append(tdIndex);
 
   const tdStatus = el('td', 'cell-status');
