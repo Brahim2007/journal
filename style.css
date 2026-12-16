@@ -88,7 +88,7 @@
 }
 
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; overflow-x: clip; }
 body { margin: 0; min-width: 320px; background: var(--bg); color: var(--ink); overflow-x: clip; }
 button, input, select { font: inherit; }
 button { cursor: pointer; }
