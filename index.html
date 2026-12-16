@@ -66,7 +66,19 @@
       <div class="panel">
         <div class="filters">
           <label class="search-field"><span class="field-label">البحث</span><span class="input-wrap"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg><input id="query" type="search" placeholder="اسم المجلة، الموضوع أو الناشر…" autocomplete="off"></span></label>
-          <label><span class="field-label">التخصص العلمي</span><select id="category"><option value="">كل التخصصات</option></select></label>
+          <div class="filter-field">
+            <span class="field-label" id="category-label">التخصص العلمي</span>
+            <div class="multi-select" id="category-select">
+              <button type="button" id="category-toggle" class="multi-toggle" aria-haspopup="true" aria-expanded="false" aria-labelledby="category-label category-toggle-text">
+                <span id="category-toggle-text">كل التخصصات</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+              </button>
+              <div class="multi-panel" id="category-panel" role="group" aria-labelledby="category-label" hidden>
+                <div class="multi-panel-head"><span>اختر تخصصًا أو أكثر</span><button type="button" id="category-clear" class="multi-clear" hidden>إلغاء الاختيار</button></div>
+                <div class="multi-options" id="category-options"></div>
+              </div>
+            </div>
+          </div>
           <label><span class="field-label">رسوم النشر</span><select id="fee"><option value="">كل الأنواع</option><option value="free">مجانية بالكامل</option><option value="optional">مسار تقليدي دون APC</option></select></label>
           <label><span class="field-label">حالة الفرصة</span><select id="status">
             <option value="">كل الحالات</option>
