@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-16",
   "sourceNote": "مجلات دولية غير جزائرية. الفهرسة بحسب الناشر أو مصادر التصنيف وليست تحققًا مباشرًا من Scopus Sources. مواعيد الأعداد المعلنة والتقديرات الإحصائية موضحة في كل سجل ولا تضمن نشر البحث. راجع حالة الاستقبال والرسوم قبل الإرسال. أضيفت دعوات أعداد خاصة من صفحات الناشرين. مسار الاشتراك المجاني قد يختلف عن الوصول المفتوح المدفوع. الربع عند توفره للإضافات الجديدة بحسب CiteScore عبر JournalRanks وقد يتفاوت حسب التخصص. الحقول الفارغة تعني عدم تأكيد المعلومة. أضيفت في 2026-12-15 مجلات Scopus مفتوحة الوصول خالية الرسوم باستقبال مستمر (JLIS.it، ALIS، JISTaP، IJISM، IJETHE) وعدد خاص لمجلة JIME.",
   "calls": [
     {
@@ -525,8 +525,8 @@
       "deadline": "2027-01-15",
       "deadlineMonth": "2027-01",
       "abstractRequired": null,
-      "feeType": "free",
-      "feeNote": "النشر التقليدي دون رسوم إلزامية. قد يُفرض رسم عند اختيار الوصول المفتوح الذهبي.",
+      "feeType": "optional",
+      "feeNote": "المسار التقليدي مجاني، وتُفرض رسوم عند اختيار النشر الذهبي المفتوح فقط.",
       "indexing": "Scopus بحسب بيانات الناشر https://www.emerald.com/pmm",
       "quartile": "",
       "status": "verified",
@@ -1163,13 +1163,13 @@
       "publicationNote": "عدد خاص. لم يتأكد تاريخ الصدور."
     },
     {
-      "openingDate": "2027-06-15",
-      "abstractDeadline": "2027-01-31",
-      "deadline": "2027-07-15",
+      "openingDate": null,
+      "abstractDeadline": null,
+      "deadline": "2027-07-01",
       "deadlineMonth": "2027-07",
       "abstractRequired": null,
-      "feeType": "free",
-      "feeNote": "النشر التقليدي دون رسوم إلزامية. قد يُفرض رسم عند اختيار الوصول المفتوح الذهبي.",
+      "feeType": "optional",
+      "feeNote": "المسار التقليدي مجاني، وتُفرض رسوم عند اختيار النشر الذهبي المفتوح فقط.",
       "indexing": "Scopus بحسب بيانات الناشر https://www.emerald.com/edi",
       "quartile": "",
       "status": "verified",
@@ -1189,7 +1189,7 @@
       "feeSource": "https://www.emerald.com/edi",
       "url": "https://www.emerald.com/edi/calls-for-submissions/2030/Artificial-Intelligence-Employment-Inequality-and",
       "publicationSource": "https://www.emerald.com/edi/calls-for-submissions/2030/Artificial-Intelligence-Employment-Inequality-and",
-      "publicationNote": "عدد خاص. لم يتأكد تاريخ الصدور. النسخة السابقة تذكر 31 يناير للملخص و1 يوليو لفتح التقديم. الصفحة الأحدث تذكر 15 يونيو لفتح التقديم دون تأكيد شرط الملخص. راجع المحررين قبل يناير."
+      "publicationNote": "تعلن صفحة العدد أن التقديم مفتوح عبر ScholarOne حتى 1 يوليو 2027. لا تحدد تاريخ فتح أو مهلة مستقلة للملخص أو موعدًا للنشر. راجعت مواعيد التقديم في 16 ديسمبر 2026."
     },
     {
       "openingDate": "2026-10-31",
