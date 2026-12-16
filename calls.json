@@ -1,6 +1,6 @@
 {
   "updatedAt": "2026-12-16",
-  "sourceNote": "تنبيهات:\n• الفهرسة والتصنيف بحسب الناشر أو مصادر التصنيف وليست تحققًا مباشرًا؛ الحقول الفارغة تعني عدم تأكيد المعلومة.\n• free: بلا رسوم إلزامية · optional: مسار تقليدي مجاني مع خيار الوصول المفتوح المدفوع.\n• مواعيد النشر معلنة أو تقديرية ولا تضمن القبول؛ راجع المصدر الرسمي قبل الإرسال.",
+  "sourceNote": "تنبيهات:\n• الفهرسة والتصنيف بحسب الناشر أو مصادر التصنيف وليست تحققًا مباشرًا؛ الحقول الفارغة تعني عدم تأكيد المعلومة.\n• free: بلا رسوم إلزامية · optional: مسار تقليدي مجاني مع خيار الوصول المفتوح المدفوع.\n• مواعيد النشر معلنة أو تقديرية ولا تضمن القبول؛ راجع المصدر الرسمي قبل الإرسال.\nمراجعة المواعيد 16 ديسمبر 2026: ميّزنا الاستقبال المستمر، والمقالات العادية بلا أجل عام، والإغلاق بحصص، وجولات التقديم. تاريخ 31 ديسمبر لمجلة JLIS.it حدّ إحالة للعدد وليس إغلاقًا عامًا. بعض المصادر لم يُتح الوصول المباشر إليها؛ تسجل ملاحظة عدم التأكد دون اختراع موعد.",
   "calls": [
     {
       "openingDate": null,
@@ -29,7 +29,11 @@
       "feeSource": "https://jios.foi.hr/index.php/jios/publication-fees",
       "url": "https://jios.foi.hr/index.php/jios",
       "publicationSource": "https://doaj.org/toc/1846-9418",
-      "publicationNote": "استقبال اعتيادي؛ متوسط DOAJ 8 أسابيع حتى النشر، فبراير 2027 تقدير إحصائي وليس موعد عدد. المجلة نصف سنوية؛ قد يتأخر صدور العدد. بحسب https://jios.foi.hr/index.php/jios/about: القرار الأول بعد التحكيم 45 يومًا في المتوسط. مصدر الفهرسة: https://www.scimagojr.com/journalsearch.php?q=19700202714&tip=sid"
+      "publicationNote": "استقبال اعتيادي؛ متوسط DOAJ 8 أسابيع حتى النشر، فبراير 2027 تقدير إحصائي وليس موعد عدد. المجلة نصف سنوية؛ قد يتأخر صدور العدد. بحسب https://jios.foi.hr/index.php/jios/about: القرار الأول بعد التحكيم 45 يومًا في المتوسط. مصدر الفهرسة: https://www.scimagojr.com/journalsearch.php?q=19700202714&tip=sid",
+      "submissionMode": "rolling",
+      "submissionNote": "تستقبل المجلة الأبحاث طوال السنة دون موعد إغلاق عام؛ القبول والتحكيم يحددان العدد.",
+      "submissionSource": "https://jios.foi.hr/index.php/jios/about",
+      "submissionVerifiedAt": "2026-12-16"
     },
     {
       "openingDate": null,
@@ -59,7 +63,11 @@
       "url": "https://brill.com/jie",
       "feeSource": "https://doaj.org/toc/2468-5542",
       "publicationSource": "https://doaj.org/toc/2468-5542",
-      "publicationNote": "استقبال اعتيادي؛ متوسط 7 أسابيع من الإرسال إلى النشر بحسب DOAJ (فبراير تقديري، ليس ضمانًا). العربية والإنجليزية. الفهرسة: https://www.scimagojr.com/journalsearch.php?clean=0&q=21101041535&tip=sid"
+      "publicationNote": "استقبال اعتيادي؛ متوسط 7 أسابيع من الإرسال إلى النشر بحسب DOAJ (فبراير تقديري، ليس ضمانًا). العربية والإنجليزية. الفهرسة: https://www.scimagojr.com/journalsearch.php?clean=0&q=21101041535&tip=sid",
+      "submissionMode": "general",
+      "submissionNote": "مقالات اعتيادية؛ لم أجد في صفحة المجلة تاريخ إغلاق عام للتقديم.",
+      "submissionSource": "https://brill.com/jie",
+      "submissionVerifiedAt": "2026-12-16"
     },
     {
       "openingDate": null,
@@ -87,7 +95,11 @@
       "feeSource": "https://journals.library.ualberta.ca/eblip/index.php/EBLIP/about",
       "url": "https://journals.library.ualberta.ca/eblip/index.php/EBLIP/about",
       "publicationSource": "https://doaj.org/toc/1715-720X",
-      "publicationNote": "استقبال اعتيادي؛ متوسط DOAJ 12 أسبوعًا من الإرسال للنشر. مارس 2027 تقدير عند الإرسال الآن؛ المجلة فصلية وتنشر في 15 مارس ويونيو، وليس موعدًا مضمونًا. الإنجليزية. مصدر الفهرسة: https://www.scimagojr.com/journalsearch.php?q=21100199774&tip=sid"
+      "publicationNote": "استقبال اعتيادي؛ متوسط DOAJ 12 أسبوعًا من الإرسال للنشر. مارس 2027 تقدير عند الإرسال الآن؛ المجلة فصلية وتنشر في 15 مارس ويونيو، وليس موعدًا مضمونًا. الإنجليزية. مصدر الفهرسة: https://www.scimagojr.com/journalsearch.php?q=21100199774&tip=sid",
+      "submissionMode": "general",
+      "submissionNote": "التقديم للمقالات الاعتيادية؛ لا يظهر موعد إغلاق عام في تعليمات المجلة، وتُحدد أعداد النشر بعد التحكيم.",
+      "submissionSource": "https://journals.library.ualberta.ca/eblip/index.php/EBLIP/about",
+      "submissionVerifiedAt": "2026-12-16"
     },
     {
       "openingDate": null,
@@ -116,7 +128,11 @@
       "feeSource": "https://jcom.sissa.it/site/about-jcom/",
       "url": "https://jcom.sissa.it/submissions/",
       "publicationSource": "https://doaj.org/toc/1824-2049",
-      "publicationNote": "استقبال اعتيادي؛ متوسط DOAJ 16 أسبوعًا حتى النشر (تقدير أبريل 2027 عند الإرسال الآن، غير مضمون). JIF 2023: 2.0 بحسب المجلة. الأبحاث المراجعية تتطلب تواصلًا مسبقًا مع التحرير. مصدر الفهرسة: https://www.scimagojr.com/journalsearch.php?q=17700156421&tip=sid"
+      "publicationNote": "استقبال اعتيادي؛ متوسط DOAJ 16 أسبوعًا حتى النشر (تقدير أبريل 2027 عند الإرسال الآن، غير مضمون). JIF 2023: 2.0 بحسب المجلة. الأبحاث المراجعية تتطلب تواصلًا مسبقًا مع التحرير. مصدر الفهرسة: https://www.scimagojr.com/journalsearch.php?q=17700156421&tip=sid",
+      "submissionMode": "rolling",
+      "submissionNote": "تقبل المقالات البحثية والخبرات التطبيقية طوال السنة؛ المقالات المراجعية تتطلب التواصل مسبقًا.",
+      "submissionSource": "https://jcom.sissa.it/submissions/",
+      "submissionVerifiedAt": "2026-12-16"
     },
     {
       "openingDate": null,
@@ -145,7 +161,11 @@
       "url": "https://janusonline.autonoma.pt/en/call-for-papers/",
       "feeSource": "https://janusonline.autonoma.pt/en/publication-guidelines/",
       "publicationSource": "https://doaj.org/toc/1647-7251",
-      "publicationNote": "دعوة عامة مفتوحة طوال العام؛ متوسط DOAJ 18 أسبوعًا؛ أبريل تقدير إحصائي لا موعد عدد. المجلة نصف سنوية. الفهرسة: https://janusonline.autonoma.pt/en/indexations-and-accreditations/"
+      "publicationNote": "دعوة عامة مفتوحة طوال العام؛ متوسط DOAJ 18 أسبوعًا؛ أبريل تقدير إحصائي لا موعد عدد. المجلة نصف سنوية. الفهرسة: https://janusonline.autonoma.pt/en/indexations-and-accreditations/",
+      "submissionMode": "rolling",
+      "submissionNote": "دعوة دائمة لاستقبال المساهمات؛ لم تُعلن نهاية موحدة للتقديم العام.",
+      "submissionSource": "https://janusonline.autonoma.pt/en/call-for-papers/",
+      "submissionVerifiedAt": "2026-12-16"
     },
     {
       "openingDate": null,
@@ -174,7 +194,11 @@
       "url": "https://revistas.usp.br/ra/en/about/submissions",
       "feeSource": "https://doaj.org/toc/1678-9857",
       "publicationSource": "https://doaj.org/toc/1678-9857",
-      "publicationNote": "استقبال اعتيادي؛ متوسط DOAJ 16 أسبوعًا؛ أبريل تقديري. الإنجليزية والبرتغالية والإسبانية. الفهرسة: https://www.scimagojr.com/journalsearch.php?q=5600152949&tip=sid"
+      "publicationNote": "استقبال اعتيادي؛ متوسط DOAJ 16 أسبوعًا؛ أبريل تقديري. الإنجليزية والبرتغالية والإسبانية. الفهرسة: https://www.scimagojr.com/journalsearch.php?q=5600152949&tip=sid",
+      "submissionMode": "rolling",
+      "submissionNote": "النشر والتقديم بنظام التدفق المستمر، ولا يوجد موعد إغلاق عام للمقالات.",
+      "submissionSource": "https://revistas.usp.br/ra/en/about/submissions",
+      "submissionVerifiedAt": "2026-12-16"
     },
     {
       "openingDate": null,
@@ -204,7 +228,11 @@
       "url": "https://www.jespsubmissions.org/",
       "feeSource": "https://www.jesp.org/about",
       "publicationSource": "https://doaj.org/toc/1559-3061",
-      "publicationNote": "استقبال مستمر وليس عددًا خاصًا؛ متوسط 24 أسبوعًا من الإرسال إلى النشر بحسب DOAJ. يونيو تقدير عند الإرسال الآن وليس موعدًا رسميًا. الإنجليزية. مصدر الفهرسة: https://www.jesp.org/about"
+      "publicationNote": "استقبال مستمر وليس عددًا خاصًا؛ متوسط 24 أسبوعًا من الإرسال إلى النشر بحسب DOAJ. يونيو تقدير عند الإرسال الآن وليس موعدًا رسميًا. الإنجليزية. مصدر الفهرسة: https://www.jesp.org/about",
+      "submissionMode": "general",
+      "submissionNote": "المجلة ترحب بالمقالات الأصلية في الفلسفة؛ لم يُعلن آخر موعد موحد للتقديم العادي.",
+      "submissionSource": "https://www.jesp.org/",
+      "submissionVerifiedAt": "2026-12-16"
     },
     {
       "openingDate": null,
@@ -232,7 +260,11 @@
       "url": "https://cjir.iir.cz/index.php/cjir/about/submissions",
       "feeSource": "https://cjir.iir.cz/index.php/cjir/about",
       "publicationSource": "https://cjir.iir.cz/index.php/cjir/metrics",
-      "publicationNote": "استقبال اعتيادي؛ متوسط الناشر 134 يومًا من الإرسال للقبول + 38 يومًا للنشر الإلكتروني، أي 172 يومًا (تقدير يونيو). نسبة القبول 14%. CiteScore 2025: 1.1. الفهرسة: https://cjir.iir.cz/index.php/cjir/subscriptions/index"
+      "publicationNote": "استقبال اعتيادي؛ متوسط الناشر 134 يومًا من الإرسال للقبول + 38 يومًا للنشر الإلكتروني، أي 172 يومًا (تقدير يونيو). نسبة القبول 14%. CiteScore 2025: 1.1. الفهرسة: https://cjir.iir.cz/index.php/cjir/subscriptions/index",
+      "submissionMode": "rolling",
+      "submissionNote": "التقديم باقٍ مفتوحًا حتى عطلة نهاية العام، لكن القرارات التحريرية تتأخر إلى ما بعدها؛ لا آخر أجل عام.",
+      "submissionSource": "https://cjir.iir.cz/index.php/cjir/announcement/view/26",
+      "submissionVerifiedAt": "2026-12-16"
     },
     {
       "openingDate": null,
@@ -261,7 +293,11 @@
       "url": "https://cjssp.uni-corvinus.hu/index.php/cjssp/about/submissions",
       "feeSource": "https://doaj.org/toc/2062-087X",
       "publicationSource": "https://doaj.org/toc/2062-087X",
-      "publicationNote": "استقبال اعتيادي؛ متوسط DOAJ 24 أسبوعًا؛ يونيو تقدير عند الإرسال الآن. الإنجليزية. الفهرسة: https://cjssp.uni-corvinus.hu/index.php/cjssp و https://www.scimagojr.com/journalsearch.php?clean=0&q=21100823440&tip=sid"
+      "publicationNote": "استقبال اعتيادي؛ متوسط DOAJ 24 أسبوعًا؛ يونيو تقدير عند الإرسال الآن. الإنجليزية. الفهرسة: https://cjssp.uni-corvinus.hu/index.php/cjssp و https://www.scimagojr.com/journalsearch.php?clean=0&q=21100823440&tip=sid",
+      "submissionMode": "general",
+      "submissionNote": "ترسل المقالات عبر المنصة؛ لا يظهر آخر أجل عام محدد للمقالات الاعتيادية.",
+      "submissionSource": "https://cjssp.uni-corvinus.hu/index.php/cjssp/about/submissions",
+      "submissionVerifiedAt": "2026-12-16"
     },
     {
       "openingDate": null,
@@ -319,7 +355,11 @@
       "feeSource": "https://dergipark.org.tr/tr/pub/hid/price-policy",
       "url": "https://dergipark.org.tr/tr/pub/hid",
       "publicationSource": "https://dergipark.org.tr/tr/pub/hid",
-      "publicationNote": "عدد يونيو 2027. يغلق التقديم عند اكتمال حصة التحكيم."
+      "publicationNote": "عدد يونيو 2027. يغلق التقديم عند اكتمال حصة التحكيم. المصدر الرسمي يحدد فتح 5 يناير لعدد يونيو و5 يوليو لعدد ديسمبر؛ الإغلاق آلي عند اكتمال الحصة.",
+      "submissionMode": "quota",
+      "submissionNote": "يفتح التقديم لعدد يونيو في 5 يناير 2027، ويغلق تلقائيًا بمجرد اكتمال الحصة دون تاريخ ثابت.",
+      "submissionSource": "https://dergipark.org.tr/tr/pub/hid/announcements/2297",
+      "submissionVerifiedAt": "2026-12-16"
     },
     {
       "openingDate": "2027-01-15",
@@ -348,7 +388,11 @@
       "feeSource": "https://dergipark.org.tr/tr/pub/cuid/price-policy",
       "url": "https://dergipark.org.tr/tr/pub/cuid/about-journal",
       "publicationSource": "https://dergipark.org.tr/tr/pub/cuid/about-journal",
-      "publicationNote": "عدد خاص باللغة الإنجليزية في ديسمبر 2027. تبدأ فترة التقديم الأولى في 15 يناير والثانية في 15 يوليو 2027. التقديم غير مستمر بين الفترتين. الموقع الإنجليزي يذكر 15 يناير و15 يوليو باعتبارهما تاريخي افتتاح جولتين؛ لم يثبت تاريخ إغلاق كل جولة."
+      "publicationNote": "عدد خاص باللغة الإنجليزية في ديسمبر 2027. تبدأ فترة التقديم الأولى في 15 يناير والثانية في 15 يوليو 2027. التقديم غير مستمر بين الفترتين. الموقع الإنجليزي يذكر 15 يناير و15 يوليو باعتبارهما تاريخي افتتاح جولتين؛ لم يثبت تاريخ إغلاق كل جولة. لا ينبغي تطبيق تاريخ 15 فبراير المذكور في إرشادات العدد العادي لشهر يونيو على العدد الخاص بديسمبر؛ لم ينص إعلان العدد الخاص على إغلاق كل جولة.",
+      "submissionMode": "windows",
+      "submissionNote": "العدد الخاص بالإنجليزية: جولتان تفتحان 15 يناير و15 يوليو 2027؛ لم يعلن تاريخ نهاية كل جولة صراحة.",
+      "submissionSource": "https://dergipark.org.tr/en/pub/cuid/about-journal",
+      "submissionVerifiedAt": "2026-12-16"
     },
     {
       "openingDate": null,
@@ -377,7 +421,11 @@
       "feeSource": "https://firstmonday.org/ojs/index.php/fm/about/submissions",
       "url": "https://firstmonday.org/ojs/index.php/fm/about/submissions",
       "publicationSource": "https://firstmonday.org/ojs/index.php/fm/about/submissions",
-      "publicationNote": "استقبال عام دون موعد محدد لنشر البحث. مصدر التصنيف لعام 2025 https://journalranks.com/journal/first-monday/"
+      "publicationNote": "استقبال عام دون موعد محدد لنشر البحث. مصدر التصنيف لعام 2025 https://journalranks.com/journal/first-monday/",
+      "submissionMode": "general",
+      "submissionNote": "تستقبل المجلة الأبحاث الاعتيادية عبر نظام الإرسال دون موعد إغلاق عام منشور.",
+      "submissionSource": "https://firstmonday.org/ojs/index.php/fm/about/submissions",
+      "submissionVerifiedAt": "2026-12-16"
     },
     {
       "openingDate": "2026-09-01",
@@ -1315,7 +1363,7 @@
       "verifiedAt": "2026-12-15",
       "addedAt": "2026-12-15",
       "publicationDate": null,
-      "publicationMonth": "2027-03",
+      "publicationMonth": "2027-05",
       "id": "cfp-jlis-rolling",
       "journal": "JLIS.it (Italian Journal of Library, Archives and Information Science)",
       "publisher": "Firenze University Press / EUM Edizioni Università di Macerata",
@@ -1327,8 +1375,12 @@
       ],
       "feeSource": "https://www.jlis.it/index.php/jlis/about/submissions",
       "url": "https://www.jlis.it/index.php/jlis/about",
-      "publicationSource": "https://doaj.org/toc/2038-1026",
-      "publicationNote": "استقبال اعتيادي؛ متوسط DOAJ 12 أسبوعًا من الإرسال إلى النشر (مارس 2027 تقدير إحصائي عند الإرسال الآن وليس موعد عدد). تصدر ثلاثة أعداد سنويًا (يناير، مايو، سبتمبر)، واللغتان الإيطالية والإنجليزية، والتحكيم مزدوج التعمية. مصدر الفهرسة: https://www.scimagojr.com/journalsearch.php?q=2038-1026&tip=issn"
+      "publicationSource": "https://jlis.it/index.php/jlis/about",
+      "publicationNote": "استقبال اعتيادي؛ متوسط DOAJ 12 أسبوعًا من الإرسال إلى النشر (مارس 2027 تقدير إحصائي عند الإرسال الآن وليس موعد عدد). تصدر ثلاثة أعداد سنويًا (يناير، مايو، سبتمبر)، واللغتان الإيطالية والإنجليزية، والتحكيم مزدوج التعمية. مصدر الفهرسة: https://www.scimagojr.com/journalsearch.php?q=2038-1026&tip=issn تصحيح بناءً على الجدول الرسمي: المقالات الواردة بحلول 31 ديسمبر تُؤهَّل للنشر ابتداءً من عدد مايو من العام التالي؛ لذا مايو 2027 هو أقرب عدد مؤهل عند الإرسال في ديسمبر 2026، وليس موعد نشر مضمونًا. المقالات المرسلة بعد ذلك مؤهلة ابتداءً من سبتمبر 2027 إذا وصلت بحلول 30 أبريل.",
+      "submissionMode": "rolling",
+      "submissionNote": "التقديم مستمر. وصول المقال قبل 31 ديسمبر 2026 يؤهله للنظر ابتداءً من عدد مايو 2027؛ هذا موعد فرز للأعداد وليس إغلاقًا للمنصة.",
+      "submissionSource": "https://jlis.it/index.php/jlis/about",
+      "submissionVerifiedAt": "2026-12-16"
     },
     {
       "openingDate": null,
@@ -1357,7 +1409,11 @@
       "feeSource": "https://or.niscpr.res.in/index.php/ALIS/about",
       "url": "https://or.niscpr.res.in/index.php/ALIS",
       "publicationSource": "https://doaj.org/toc/0975-2404",
-      "publicationNote": "استقبال اعتيادي؛ متوسط DOAJ 20 أسبوعًا من الإرسال إلى النشر (مايو 2027 تقدير إحصائي عند الإرسال الآن وليس موعد عدد). فصلية؛ التحكيم مزدوج التعمية وقد يستغرق حتى أربعة أشهر من الإرسال؛ اللغتان الإنجليزية والهندية بحسب المجلة. مصدر الفهرسة: https://www.scimagojr.com/journalsearch.php?q=0972-5423&tip=issn"
+      "publicationNote": "استقبال اعتيادي؛ متوسط DOAJ 20 أسبوعًا من الإرسال إلى النشر (مايو 2027 تقدير إحصائي عند الإرسال الآن وليس موعد عدد). فصلية؛ التحكيم مزدوج التعمية وقد يستغرق حتى أربعة أشهر من الإرسال؛ اللغتان الإنجليزية والهندية بحسب المجلة. مصدر الفهرسة: https://www.scimagojr.com/journalsearch.php?q=0972-5423&tip=issn",
+      "submissionMode": "general",
+      "submissionNote": "التقديم الإلكتروني للأبحاث الاعتيادية متاح وفق تعليمات المؤلفين؛ لم تعلن المجلة موعد غلق شاملًا.",
+      "submissionSource": "https://or.niscpr.res.in/index.php/ALIS/about/submissions",
+      "submissionVerifiedAt": "2026-12-16"
     },
     {
       "openingDate": null,
@@ -1386,7 +1442,11 @@
       "feeSource": "http://www.jistap.org/journal/journalintro.do?journalSeq=J000043&introMenuId=0103",
       "url": "https://www.jistap.org/",
       "publicationSource": "https://doaj.org/toc/2287-4577",
-      "publicationNote": "استقبال اعتيادي؛ متوسط DOAJ 12 أسبوعًا من الإرسال إلى النشر (مارس 2027 تقدير إحصائي عند الإرسال الآن وليس موعد عدد). فصلية (مارس، يونيو، سبتمبر، ديسمبر)؛ تحكيم أحادي التعمية؛ تقديم تحرير لغوي مجاني للمقبولين. مصدر الفهرسة: https://www.scimagojr.com/journalsearch.php?q=2287-4577&tip=issn"
+      "publicationNote": "استقبال اعتيادي؛ متوسط DOAJ 12 أسبوعًا من الإرسال إلى النشر (مارس 2027 تقدير إحصائي عند الإرسال الآن وليس موعد عدد). فصلية (مارس، يونيو، سبتمبر، ديسمبر)؛ تحكيم أحادي التعمية؛ تقديم تحرير لغوي مجاني للمقبولين. مصدر الفهرسة: https://www.scimagojr.com/journalsearch.php?q=2287-4577&tip=issn",
+      "submissionMode": "general",
+      "submissionNote": "مقالة اعتيادية؛ لم أجد موعد إغلاق عام مؤرخًا في المصادر المتاحة؛ تحقق من بوابة الإرسال قبل التقديم.",
+      "submissionSource": "https://www.jistap.org/",
+      "submissionVerifiedAt": "2026-12-16"
     },
     {
       "openingDate": null,
@@ -1415,7 +1475,11 @@
       "feeSource": "https://ijism.isc.ac/index.php/ijism/about/editorialPolicies#openAccessPolicy",
       "url": "https://ijism.isc.ac/index.php/ijism",
       "publicationSource": "https://doaj.org/toc/2008-8310",
-      "publicationNote": "استقبال اعتيادي؛ متوسط DOAJ 12 أسبوعًا من الإرسال إلى النشر (مارس 2027 تقدير إحصائي عند الإرسال الآن وليس موعد عدد). فصلية؛ تحكيم مزدوج التعمية؛ يُفحص التشابه قبل التحكيم. مصدر الفهرسة: https://www.scimagojr.com/journalsearch.php?q=2008-8302&tip=issn"
+      "publicationNote": "استقبال اعتيادي؛ متوسط DOAJ 12 أسبوعًا من الإرسال إلى النشر (مارس 2027 تقدير إحصائي عند الإرسال الآن وليس موعد عدد). فصلية؛ تحكيم مزدوج التعمية؛ يُفحص التشابه قبل التحكيم. مصدر الفهرسة: https://www.scimagojr.com/journalsearch.php?q=2008-8302&tip=issn",
+      "submissionMode": "general",
+      "submissionNote": "مقالة اعتيادية؛ لم أتمكن من توثيق موعد إغلاق عام من بوابة المجلة أثناء هذه المراجعة.",
+      "submissionSource": "https://ijism.isc.ac/index.php/ijism",
+      "submissionVerifiedAt": "2026-12-16"
     },
     {
       "openingDate": null,
@@ -1443,7 +1507,11 @@
       "feeSource": "https://link.springer.com/journal/41239/submission-guidelines",
       "url": "https://educationaltechnologyjournal.springeropen.com/",
       "publicationSource": "https://doaj.org/toc/2365-9440",
-      "publicationNote": "استقبال اعتيادي؛ متوسط DOAJ 6 أسابيع من الإرسال إلى النشر (فبراير 2027 تقدير إحصائي عند الإرسال الآن وليس موعد عدد). مجلة وصول مفتوح كامل وتحكيم مزدوج التعمية. الرسوم مغطاة من الجامعة المفتوحة في كتالونيا؛ صفحة الرسوم: https://link.springer.com/journal/41239/submission-guidelines"
+      "publicationNote": "استقبال اعتيادي؛ متوسط DOAJ 6 أسابيع من الإرسال إلى النشر (فبراير 2027 تقدير إحصائي عند الإرسال الآن وليس موعد عدد). مجلة وصول مفتوح كامل وتحكيم مزدوج التعمية. الرسوم مغطاة من الجامعة المفتوحة في كتالونيا؛ صفحة الرسوم: https://link.springer.com/journal/41239/submission-guidelines",
+      "submissionMode": "general",
+      "submissionNote": "المسار الاعتيادي لإرسال الأبحاث؛ لم يُذكر موعد إغلاق موحد على صفحة المجلة العامة.",
+      "submissionSource": "https://educationaltechnologyjournal.springeropen.com/",
+      "submissionVerifiedAt": "2026-12-16"
     },
     {
       "openingDate": "2026-10-22",
@@ -1787,7 +1855,11 @@
       "feeSource": "https://informationr.net/ir/about.html",
       "url": "https://publicera.kb.se/ir/about/submissions",
       "publicationSource": "https://publicera.kb.se/ir/about/submissions",
-      "publicationNote": "استقبال عام عبر منصة Publicera بحسب تعليمات المجلة https://informationr.net/ir/author2.html ؛ Q2 SJR 2025 في المكتبات والمعلومات. لا رسوم تقديم أو نشر وفق سياسة المجلة؛ راجع تعليمات التنسيق الحالية."
+      "publicationNote": "استقبال عام عبر منصة Publicera بحسب تعليمات المجلة https://informationr.net/ir/author2.html ؛ Q2 SJR 2025 في المكتبات والمعلومات. لا رسوم تقديم أو نشر وفق سياسة المجلة؛ راجع تعليمات التنسيق الحالية.",
+      "submissionMode": "general",
+      "submissionNote": "تقديم المقالات الاعتيادية وفق تعليمات المجلة؛ لم يظهر تاريخ إغلاق عام موثق، وتعذر فتح صفحة التقديم مباشرة وقت الفحص.",
+      "submissionSource": "https://publicera.kb.se/ir/about/submissions",
+      "submissionVerifiedAt": "2026-12-16"
     },
     {
       "openingDate": null,
@@ -1816,7 +1888,11 @@
       "feeSource": "https://liberquarterly.eu/policies",
       "url": "https://liberquarterly.eu/submission-information",
       "publicationSource": "https://liberquarterly.eu/about",
-      "publicationNote": "استقبال عام؛ تنشر المقالات إلكترونيًا بصيغتها النهائية فور جاهزيتها وفق المجلة؛ دون تاريخ نشر محدد."
+      "publicationNote": "استقبال عام؛ تنشر المقالات إلكترونيًا بصيغتها النهائية فور جاهزيتها وفق المجلة؛ دون تاريخ نشر محدد.",
+      "submissionMode": "general",
+      "submissionNote": "تقبل المجلة المساهمات الاعتيادية عبر بوابتها؛ لم يعلن موعد إغلاق موحد.",
+      "submissionSource": "https://liberquarterly.eu/submission-information",
+      "submissionVerifiedAt": "2026-12-16"
     },
     {
       "openingDate": null,
@@ -1845,7 +1921,11 @@
       "feeSource": "https://doaj.org/toc/1938-4122",
       "url": "https://openjournals.neu.edu/dhq/home/about/submissions",
       "publicationSource": "https://doaj.org/toc/1938-4122",
-      "publicationNote": "استقبال عام؛ متوسط DOAJ 24 أسبوعًا من الإرسال للنشر لا يمثل ضمانًا. Q2 SJR 2025 في الآداب والعلوم الإنسانية متعددة التخصصات."
+      "publicationNote": "استقبال عام؛ متوسط DOAJ 24 أسبوعًا من الإرسال للنشر لا يمثل ضمانًا. Q2 SJR 2025 في الآداب والعلوم الإنسانية متعددة التخصصات.",
+      "submissionMode": "general",
+      "submissionNote": "بوابة إرسال المقالات البحثية متاحة دون إعلان موعد إغلاق عام.",
+      "submissionSource": "https://openjournals.neu.edu/dhq/home/about/submissions",
+      "submissionVerifiedAt": "2026-12-16"
     },
     {
       "openingDate": null,
@@ -1873,7 +1953,11 @@
       "feeSource": "https://doaj.org/toc/2311-1550",
       "url": "https://www.col.org/journal-learning-for-development/",
       "publicationSource": "https://doaj.org/toc/2311-1550",
-      "publicationNote": "استقبال عام؛ متوسط DOAJ 24 أسبوعًا من الإرسال للنشر وليس ضمانًا. تصنيف الربع لم يُثبت بسنة واضحة."
+      "publicationNote": "استقبال عام؛ متوسط DOAJ 24 أسبوعًا من الإرسال للنشر وليس ضمانًا. تصنيف الربع لم يُثبت بسنة واضحة.",
+      "submissionMode": "general",
+      "submissionNote": "تستقبل المجلة الأبحاث والأوراق التطبيقية عبر بوابة الإرسال؛ لا موعد غلق عام معلن.",
+      "submissionSource": "https://jl4d.org/index.php/ejl4d/about/submissions",
+      "submissionVerifiedAt": "2026-12-16"
     },
     {
       "openingDate": null,
@@ -1901,7 +1985,11 @@
       "feeSource": "https://doaj.org/toc/2304-070X",
       "url": "https://icde.org/open-praxis/",
       "publicationSource": "https://doaj.org/toc/2304-070X",
-      "publicationNote": "استقبال عام؛ متوسط DOAJ 13 أسبوعًا. Q1 CiteScore 2025 بحسب https://journalcompass.com/en/journals/open-praxis-2304070x.html ؛ تأكد من حالة الاستقبال والفهرسة قبل التقديم. الناشر يذكر CiteScore 4.7؛ الفهرسة مدعومة بسجل ISSN ومصدر ثانوي، وليست مراجعة مباشرة في Scopus Sources."
+      "publicationNote": "استقبال عام؛ متوسط DOAJ 13 أسبوعًا. Q1 CiteScore 2025 بحسب https://journalcompass.com/en/journals/open-praxis-2304070x.html ؛ تأكد من حالة الاستقبال والفهرسة قبل التقديم. الناشر يذكر CiteScore 4.7؛ الفهرسة مدعومة بسجل ISSN ومصدر ثانوي، وليست مراجعة مباشرة في Scopus Sources.",
+      "submissionMode": "general",
+      "submissionNote": "مقالات اعتيادية؛ لا آخر أجل موحد معلن على صفحة الناشر، وتُراجع نافذة التقديم داخل موقع المجلة.",
+      "submissionSource": "https://icde.org/open-praxis/",
+      "submissionVerifiedAt": "2026-12-16"
     },
     {
       "openingDate": null,
@@ -1928,7 +2016,11 @@
       "feeSource": "https://jldhe.aldinhe.ac.uk/about/",
       "url": "https://jldhe.aldinhe.ac.uk/about/",
       "publicationSource": "https://jldhe.aldinhe.ac.uk/about/",
-      "publicationNote": "استقبال عام ضمن تخصص تطوير التعلم الجامعي، وليست مجلة تعليم عامة؛ لا رسوم تقديم أو معالجة بحسب المجلة."
+      "publicationNote": "استقبال عام ضمن تخصص تطوير التعلم الجامعي، وليست مجلة تعليم عامة؛ لا رسوم تقديم أو معالجة بحسب المجلة.",
+      "submissionMode": "general",
+      "submissionNote": "التقديم للمقالات العادية عبر المنصة، ولا موعد عام محدد للإغلاق؛ مواعيد الأعداد الخاصة تختلف.",
+      "submissionSource": "https://jldhe.aldinhe.ac.uk/publish-with-us/submission-guidelines/",
+      "submissionVerifiedAt": "2026-12-16"
     },
     {
       "openingDate": null,
@@ -1956,7 +2048,11 @@
       "feeSource": "https://www.scimagojr.com/journalsearch.php?clean=0&q=17781&tip=sid",
       "url": "https://www.irrodl.org/index.php/irrodl",
       "publicationSource": "https://www.irrodl.org/index.php/irrodl",
-      "publicationNote": "استقبال عام؛ Q1 CiteScore 2025 في التعليم بحسب https://journalindexes.com/international-review-of-research-in-open-and-distributed-learning-14923831/ ؛ SCImago يذكر عدم رسوم التقديم والنشر. راجع حالة الاستقبال في منصة المجلة."
+      "publicationNote": "استقبال عام؛ Q1 CiteScore 2025 في التعليم بحسب https://journalindexes.com/international-review-of-research-in-open-and-distributed-learning-14923831/ ؛ SCImago يذكر عدم رسوم التقديم والنشر. راجع حالة الاستقبال في منصة المجلة.",
+      "submissionMode": "general",
+      "submissionNote": "بوابة التقديم للمقالات الاعتيادية مفتوحة، ولا يظهر آخر موعد عام في إرشادات التقديم؛ الأعداد الخاصة لها مواعيد مستقلة.",
+      "submissionSource": "https://www.irrodl.org/index.php/irrodl/about/submissions",
+      "submissionVerifiedAt": "2026-12-16"
     },
     {
       "openingDate": null,
@@ -1990,8 +2086,8 @@
     {
       "openingDate": "2027-01-01",
       "abstractDeadline": null,
-      "deadline": null,
-      "deadlineMonth": null,
+      "deadline": "2027-03-01",
+      "deadlineMonth": "2027-03",
       "abstractRequired": null,
       "feeType": "free",
       "feeNote": "وصول مفتوح ماسي؛ لا رسوم إلزامية لمعالجة المقالة وفق المصدر.",
@@ -2001,7 +2097,7 @@
       "verifiedAt": "2026-12-16",
       "addedAt": "2026-12-16",
       "publicationDate": null,
-      "publicationMonth": null,
+      "publicationMonth": "2027-12",
       "id": "cfp-juhis-2027-01",
       "journal": "Journal of Universal History Studies",
       "publisher": "Sabit Dokuyan",
@@ -2014,7 +2110,11 @@
       "feeSource": "https://dergipark.org.tr/en/pub/juhis/price-policy",
       "url": "https://dergipark.org.tr/en/pub/juhis",
       "publicationSource": "https://dergipark.org.tr/en/pub/juhis",
-      "publicationNote": "الاستقبال مغلق حاليًا ويعاد فتحه في 1 يناير 2027؛ الإغلاق المعتاد في مارس أو عند اكتمال الحصة، وليس موعدًا نهائيًا مؤكدًا. التركية والإنجليزية؛ الأولوية للبحوث بالإنجليزية المبنية على مصادر أرشيفية أجنبية. لا رسوم تقديم أو نشر."
+      "publicationNote": "تستقبل الأبحاث من 1 يناير إلى 1 مارس 2027 أو حتى امتلاء الحصة (قد يغلق قبل الموعد). تعلن المجلة صراحة أن معظم الأبحاث الواردة ستُدرس للنشر ابتداءً من عدد ديسمبر 2027 على أقرب تقدير، دون ضمان تاريخ النشر؛ لذلك يظهر هذا السجل خارج نافذة الستة أشهر في الرادار. تنشر أبحاثًا أصلية بالتركية والإنجليزية. القبول مشروط بحيازة جميع المؤلفين درجة الدكتوراه والعمل في هيئة أكاديمية جامعية وفق تعليمات الناشر. المصدر: https://dergipark.org.tr/en/pub/juhis",
+      "submissionMode": "windows",
+      "submissionNote": "الفترة المعلنة من 1 يناير إلى 1 مارس 2027؛ قد تغلق المنصة قبل 1 مارس عند امتلاء الحصة.",
+      "submissionSource": "https://dergipark.org.tr/en/pub/juhis",
+      "submissionVerifiedAt": "2026-12-16"
     },
     {
       "openingDate": null,
