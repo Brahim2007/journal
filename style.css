@@ -89,7 +89,7 @@
 
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
-body { margin: 0; min-width: 320px; background: var(--bg); color: var(--ink); }
+body { margin: 0; min-width: 320px; background: var(--bg); color: var(--ink); overflow-x: clip; }
 button, input, select { font: inherit; }
 button { cursor: pointer; }
 a { color: inherit; }
@@ -265,15 +265,16 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .table-wrap { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; box-shadow: var(--shadow); overflow-x: auto; }
 .calls-table { width: 100%; border-collapse: collapse; table-layout: fixed; min-width: 820px; }
 .calls-table thead th { text-align: right; padding: 12px 14px; background: var(--surface-2); border-bottom: 1px solid var(--line); color: var(--muted); font-size: 14px; font-weight: 700; white-space: normal; }
-.calls-table th:nth-child(1) { width: 29%; }
+.calls-table th:nth-child(1) { width: 27%; }
 .calls-table th:nth-child(2) { width: 14%; }
 .calls-table th:nth-child(3) { width: 13%; }
 .calls-table th:nth-child(4) { width: 11%; }
 .calls-table th:nth-child(5) { width: 10%; }
 .calls-table th:nth-child(6) { width: 14%; }
-.calls-table th:nth-child(7) { width: 9%; }
+.calls-table th:nth-child(7) { width: 11%; }
 .calls-table th:first-child, .calls-table td:first-child { padding-inline-start: 18px; }
-.calls-table th:last-child, .calls-table td:last-child { padding-inline-end: 18px; }
+.calls-table th:last-child, .calls-table td:last-child { padding-inline-end: 10px; background-clip: padding-box; }
+.cell-action { padding-inline-start: 4px; }
 .call-row { cursor: pointer; transition: background .15s; }
 .call-row:nth-child(even) { background: color-mix(in srgb, var(--surface-2) 65%, transparent); }
 .call-row:hover { background: var(--accent-tint); }
