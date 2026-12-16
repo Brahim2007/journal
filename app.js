@@ -65,7 +65,8 @@ function evaluate(c, now = today()) {
   const urgent = !inactive && !expired && !opening && remaining <= 30;
 
   let bucket;
-  if (inactive || expired) bucket = 'expired';
+  if (c.status === 'pending' && !expired) bucket = 'pending';
+  else if (inactive || expired) bucket = 'expired';
   else if (unknownPub) bucket = 'unknown';
   else if (beyond) bucket = 'beyond';
   else bucket = 'window';
@@ -78,7 +79,10 @@ function evaluate(c, now = today()) {
 
 function statusInfo(c, s) {
   let label, tone;
-  if (s.inactive) {
+  if (c.status === 'pending' && s.deadlineExpired) {
+    label = 'انتهى أجل التقديم (قيد التحقق)';
+    tone = 'expired';
+  } else if (s.inactive) {
     label = c.status === 'closed' ? 'مغلقة' : c.status === 'cancelled' ? 'ملغاة' : 'بانتظار التحقق';
     tone = 'muted';
   } else if (s.deadlineExpired) {
@@ -116,6 +120,7 @@ function feeTypeLabel(type) {
 
 function statusLabel(status) {
   if (status === 'verified') return 'متحقق (verified)';
+  if (status === 'pending') return 'قيد التحقق (pending)';
   if (status === 'closed') return 'مغلق (closed)';
   if (status === 'cancelled') return 'ملغى (cancelled)';
   return status || 'غير محدد';
@@ -371,7 +376,7 @@ function openDetail(c, now = today()) {
   body.append(linksRow(c));
 
   const bottom = el('div', 'modal-bottom');
-  const stateText = s.bucket === 'window' ? 'ضمن نافذة النشر' : s.bucket === 'unknown' ? 'بانتظار تاريخ النشر' : s.bucket === 'beyond' ? 'بعد نافذة الستة أشهر' : 'غير متاحة حاليًا';
+  const stateText = s.bucket === 'window' ? 'ضمن نافذة النشر' : s.bucket === 'unknown' ? 'بانتظار تاريخ النشر' : s.bucket === 'beyond' ? 'بعد نافذة الستة أشهر' : s.bucket === 'pending' ? 'دعوة قيد التحقق' : 'غير متاحة حاليًا';
   bottom.append(el('span', 'verify', c.verifiedAt ? 'آخر تحقق: ' + c.verifiedAt : 'البيانات قيد التحقق'));
   bottom.append(el('span', 'state-chip state-' + s.bucket, stateText));
   body.append(bottom);
@@ -477,12 +482,13 @@ function render() {
     if (status === 'window' && s.bucket !== 'window') return false;
     if (status === 'urgent' && !s.urgent) return false;
     if (status === 'unknown' && s.bucket !== 'unknown') return false;
+    if (status === 'pending' && s.bucket !== 'pending') return false;
     if (status === 'beyond' && s.bucket !== 'beyond') return false;
     if (status === 'expired' && s.bucket !== 'expired') return false;
     return true;
   });
 
-  const bucketOrder = { window: 0, unknown: 1, beyond: 2, expired: 3 };
+  const bucketOrder = { window: 0, unknown: 1, beyond: 2, pending: 3, expired: 4 };
   const deadlineKey = x => x.s.nextDeadline || '9999-12-31';
   const pubKey = x => publicationKey(x.c) || '9999-12-31';
   results.sort((a, b) => {
