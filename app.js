@@ -95,7 +95,11 @@ function statusInfo(c, s) {
   } else if (s.remaining <= 30) {
     label = 'متبقي ' + countFormatter.format(s.remaining) + ' يومًا'; tone = 'urgent';
   } else if (!s.nextDeadline) {
-    label = 'استقبال مستمر'; tone = 'ok';
+    if (c.submissionMode === 'windows') label = 'فترات تقديم محددة';
+    else if (c.submissionMode === 'quota') label = 'حتى اكتمال الحصة';
+    else if (c.submissionMode === 'general') label = 'تقديم اعتيادي';
+    else label = 'استقبال مستمر';
+    tone = 'ok';
   } else {
     label = 'التقديم متاح'; tone = 'ok';
   }
