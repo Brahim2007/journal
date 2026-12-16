@@ -164,14 +164,27 @@ function keyDate(label, value, hint, tone) {
 }
 
 function deadlineParts(c, now) {
-  const value = c.deadline ? dateLabel(c.deadline) : c.deadlineMonth ? monthLabel(c.deadlineMonth) : 'غير معلن';
+  let value = c.deadline ? dateLabel(c.deadline) : c.deadlineMonth ? monthLabel(c.deadlineMonth) : 'غير معلن';
   let hint = 'راجع تفاصيل المجلة';
   if (c.deadline) {
     const d = days(c.deadline, now);
     hint = d === 0 ? 'آخر يوم لإرسال البحث' : d > 0 ? 'متبقي ' + countFormatter.format(d) + ' يومًا' : 'انتهى في ' + dateLabel(c.deadline);
     if (c.deadlineMonth) hint += ' · ' + monthLabel(c.deadlineMonth);
+    if (c.submissionNote) hint += ' · ' + c.submissionNote;
   } else if (c.deadlineMonth) {
     hint = c.deadlineMonth < now.slice(0, 7) ? 'انتهى الشهر' : 'اليوم غير محدد';
+  } else if (c.submissionMode === 'rolling') {
+    value = 'استقبال مستمر';
+    hint = c.submissionNote || 'لا موعد إغلاق عام';
+  } else if (c.submissionMode === 'general') {
+    value = 'لا أجل عام محدد';
+    hint = c.submissionNote || 'تقديم اعتيادي؛ راجع شروط الإرسال';
+  } else if (c.submissionMode === 'quota') {
+    value = 'حتى اكتمال الحصة';
+    hint = c.submissionNote || 'يُغلق الاستقبال عند بلوغ الحصة';
+  } else if (c.submissionMode === 'windows') {
+    value = 'جولات تقديم محددة';
+    hint = c.submissionNote || 'الموعد النهائي للجولة غير محدد';
   }
   return { value, hint, tone: c.deadline ? 'deadline' : 'undated' };
 }
@@ -199,6 +212,7 @@ function noteBlock(c) {
 function linksRow(c) {
   const links = el('div', 'links');
   addLink(links, 'الإعلان الرسمي', c.url, 'link-button primary');
+  if (c.submissionSource && c.submissionSource !== c.url) addLink(links, 'مصدر مواعيد التقديم', c.submissionSource);
   addLink(links, 'مصدر الرسوم', c.feeSource);
   addLink(links, 'مصدر تاريخ النشر', c.publicationSource);
   return links;
@@ -340,6 +354,7 @@ function openDetail(c, now = today()) {
     metaItem('الفهرسة', c.indexing, { wide: true }),
     metaItem('التصنيف', c.quartile),
     metaItem('فتح التقديم', c.openingDate ? dateLabel(c.openingDate) : null),
+    ...(c.submissionNote ? [metaItem('نظام استقبال الأبحاث', c.submissionNote, { wide: true })] : []),
     metaItem('رسوم النشر', c.feeNote, { wide: true }),
     metaItem('إرسال الملخص', abstractText(c, now)),
     metaItem('تاريخ الإضافة', c.addedAt || null),
