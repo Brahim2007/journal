@@ -1,9 +1,9 @@
 @echo off
 setlocal
 cd /d "%~dp0"
-title Jornal - Local Server
+title Journal - Local Server
 if not exist "index.html" (
-    echo ERROR: Put this file inside the Jornal website folder.
+    echo ERROR: Put this file inside the Journal website folder.
     pause
     exit /b 1
 )
