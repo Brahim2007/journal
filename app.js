@@ -541,13 +541,22 @@ async function load(manual = false) {
         !fresh.calls.every(c => typeof c.journal === 'string' && Array.isArray(c.categories))) throw Error('Invalid data');
     data = fresh;
 
-    const categorySelect = $('category');
-    const previous = categorySelect.value;
-    categorySelect.replaceChildren(new Option('كل التخصصات', ''));
-    for (const category of [...new Set(data.calls.flatMap(c => c.categories))].sort((a, b) => a.localeCompare(b, 'ar'))) {
-      categorySelect.add(new Option(category, category));
+    const categoryOptions = $('category-options');
+    const previous = new Set(selectedCategories);
+    categoryOptions.replaceChildren();
+    const allCategories = [...new Set(data.calls.flatMap(c => c.categories))].sort((a, b) => a.localeCompare(b, 'ar'));
+    selectedCategories.clear();
+    for (const category of allCategories) {
+      const option = el('label', 'multi-option');
+      const box = el('input');
+      box.type = 'checkbox';
+      box.value = category;
+      box.checked = previous.has(category);
+      if (box.checked) selectedCategories.add(category);
+      option.append(box, el('span', null, category));
+      categoryOptions.append(option);
     }
-    categorySelect.value = [...categorySelect.options].some(option => option.value === previous) ? previous : '';
+    updateCategoryUI();
     $('updated').textContent = 'آخر تحديث للبيانات: ' + (data.updatedAt || 'غير محدد');
     $('source').textContent = data.sourceNote || '';
     $('notice').classList.remove('error');
@@ -564,12 +573,16 @@ async function load(manual = false) {
   }
 }
 
-for (const id of ['query', 'category', 'fee', 'status', 'sort']) {
+setupCategoryFilter();
+updateCategoryUI();
+for (const id of ['query', 'fee', 'status', 'sort']) {
   $(id).addEventListener(id === 'query' ? 'input' : 'change', render);
 }
 $('clear').addEventListener('click', () => {
   $('query').value = '';
-  $('category').value = '';
+  selectedCategories.clear();
+  for (const box of $('category-options').querySelectorAll('input[type="checkbox"]')) box.checked = false;
+  updateCategoryUI();
   $('fee').value = '';
   $('status').value = '';
   $('sort').value = 'priority';
