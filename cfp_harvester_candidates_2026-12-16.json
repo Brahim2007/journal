@@ -5,9 +5,11 @@
   "sourceCount": 77,
   "existingDatabaseCount": 83,
   "acceptedToCalls": 0,
+  "importedPendingToCalls": 24,
+  "pendingImportedAt": "2026-12-16",
   "selectionCount": 24,
-  "selectionRule": "Humanities or social sciences relevance, manuscript deadline by 2027-06-30, no previously identified duplicate. A pending item is NOT verified for timely publication. It cannot be promoted to calls.json until Scopus, mandatory publication fees, and official publication time or documented submission-to-publication turnaround are verified.",
-  "reasonForNoDirectImport": "Every source record had fee_status=not_checked and scopus_check=not_checked, and none contained an independently verified publication date. Many Emerald hybrid journals permit free subscription publishing, but a short first-decision period plus acceptance-to-publication days does not establish total submission-to-publication time.",
+  "selectionRule": "Humanities or social sciences relevance, manuscript deadline by 2027-06-30, no previously identified duplicate. The 24 candidates have now been imported into calls.json as pending records, not as verified opportunities. Scopus indexing, mandatory publication fees, and timely publication remain unverified.",
+  "reasonForNoVerifiedImport": "Every source record had fee_status=not_checked and scopus_check=not_checked, and none contained an independently verified publication date. Many Emerald hybrid journals permit free subscription publishing, but first-decision time plus acceptance-to-publication days does not establish total submission-to-publication time.",
   "journalPolicyChecked": {
     "Qualitative Market Research": "https://www.emerald.com/qmr",
     "Journal of Knowledge Management": "https://www.emerald.com/jkm",
