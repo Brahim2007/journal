@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 220" fill="none">
+<defs>
+ <linearGradient id="page" x2=".8" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#accfff"/></linearGradient>
+ <path id="spark" d="M0-9Q1-1 8 0Q1 1 0 9Q-1 1-8 0Q-1-1 0-9" fill="#ffda84"/>
+ <g id="leaf">
+ <path d="M0 41Q-47 4-118 26L-106-54Q-43-73 0-30Z" fill="#78a9f7" stroke="#e3eeff"/>
+ <path d="M0 39Q-43 4-112 19L-100-58Q-47-74 0-30Z" fill="#dcf0ff" stroke="#729fea"/>
+ <path d="M0 37Q-42 1-107 12L-93-65Q-35-74 0-30Z" fill="url(#page)" stroke="white"/>
+ <path d="M-80-48Q-44-51-15-29M-82-37Q-44-40-15-18M-84-26Q-44-29-15-7M-86-15Q-44-18-15 4M-88-4Q-57-6-40 3" stroke="#779cdb" stroke-width="2" stroke-linecap="round"/>
+ </g>
+</defs>
+<g stroke="#94caff" opacity=".46">
+<circle cx="220" cy="116" r="93"/><circle cx="220" cy="116" r="116" stroke-dasharray="3 6"/>
+<ellipse cx="220" cy="115" rx="202" ry="61" transform="rotate(-13 220 115)"/>
+<ellipse cx="220" cy="115" rx="180" ry="63" transform="rotate(18 220 115)"/>
+</g>
+<g transform="translate(220 145) rotate(-7)">
+<path d="M-128 25L-113-51Q-48-69 0-21Q48-69 113-51L128 25V35Q48 16 9 49H-9Q-48 16-128 35Z" fill="#3275ed" stroke="#83bfff" stroke-width="2"/>
+<use href="#leaf"/><use href="#leaf" transform="scale(-1 1)"/>
+<path d="M56-63Q65-66 77-66L85 32L74 23L65 35Z" fill="#ffbd4b"/>
+</g>
+<use href="#spark" x="91" y="63"/><use href="#spark" x="355" y="144"/><use href="#spark" x="248" y="30"/>
+<g fill="#8ce4fc"><circle cx="42" cy="116" r="4"/><circle cx="346" cy="38" r="4"/><circle cx="171" cy="37" r="3"/><circle cx="385" cy="97" r="3"/></g>
+</svg>

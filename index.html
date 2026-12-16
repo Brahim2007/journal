@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#142f65">
+  <meta name="description" content="رادار النشر العلمي: قاعدة بيانات محدثة لفرص النشر العلمي ودعوات استقبال البحوث، تعرض جميع السجلات وتفاصيلها وروابطها الرسمية.">
+  <title>رادار النشر العلمي | فرص نشر ودعوات بحوث</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#opportunities">انتقل إلى دعوات النشر</a>
+
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="./" aria-label="الرئيسية — رادار النشر العلمي">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="15.5" stroke="currentColor" stroke-width="1.6" opacity=".6"/><circle cx="24" cy="24" r="9" stroke="currentColor" stroke-width="1.6"/><circle cx="24" cy="24" r="2.8" fill="currentColor"/><path d="M24 24 37 11" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/><circle cx="37" cy="11" r="3" fill="#b7e6ad"/></svg>
+        </span>
+        <span class="brand-text">رادار النشر العلمي<small lang="en" dir="ltr">ACADEMIC PUBLICATION RADAR</small></span>
+      </a>
+      <div class="header-actions">
+        
+        <button id="theme" class="icon-button" type="button" aria-label="تبديل الوضع الليلي" title="تبديل الوضع الليلي">◐</button>
+        <button id="refresh" class="refresh-button" type="button" aria-label="تحديث البيانات" title="تحديث البيانات">
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 0 0-14.6-4.6L3 9"/><path d="M3 3v6h6"/><path d="M4 13a8 8 0 0 0 14.6 4.6L21 15"/><path d="M21 21v-6h-6"/></svg>
+          <span>تحديث البيانات</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <h1 id="hero-title">اكتشف فرص <span>النشر العلمي</span></h1>
+        <p>ابحث عن المجلة المناسبة لبحثك وقارن بين مواعيد التقديم والرسوم والفهرسة.</p>
+        <div class="updated-stamp"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0M12 7v5l3 2"/></svg><span id="updated" aria-live="polite">جارٍ تحميل البيانات…</span></div>
+      </div>
+      <img class="hero-art" src="book.svg" alt="">
+    </section>
+
+    <section class="stats" aria-label="تصفية حسب حالة الدعوة">
+      <button type="button" class="stat" data-status="" aria-pressed="false"><span><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3h13v15H4z M8 7h5M8 11h5M8 21h12V6"/></svg></span><strong id="total">—</strong>إجمالي الدعوات</button>
+      <button type="button" class="stat" data-status="window" aria-pressed="false"><span><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0M8 12l3 3 5-6"/></svg></span><strong id="in-window">—</strong>نشر خلال 6 أشهر</button>
+      <button type="button" class="stat" data-status="urgent" aria-pressed="false"><span><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0M12 7v5l3 2"/></svg></span><strong id="soon">—</strong>تقديم خلال 30 يومًا</button>
+      <button type="button" class="stat" data-status="unknown" aria-pressed="false"><span><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18v16H3zM3 10h18M7 3v4M17 3v4M10 15h4"/></svg></span><strong id="unknown">—</strong>موعد النشر غير معلن</button>
+    </section>
+
+    <section class="opportunities" id="opportunities" aria-labelledby="opportunities-heading">
+      <div class="section-heading">
+        <div class="heading-title"><h2 id="opportunities-heading">دعوات النشر</h2><span id="count" class="result-count" aria-live="polite">—</span></div>
+        <div class="heading-tools">
+          <button id="clear" class="clear-button" type="button"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10a9 9 0 1 1 2 8M3 4v6h6"/></svg>إعادة الضبط</button>
+          <div class="view-switch" role="group" aria-label="طريقة العرض">
+            <button id="view-table-btn" class="view-btn" type="button" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18v14H3zM3 10h18M3 15h18M15 5v14"/></svg> جدول</button>
+            <button id="view-cards-btn" class="view-btn" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg> بطاقات</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="filters">
+          <label class="search-field"><span class="field-label">البحث</span><span class="input-wrap"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg><input id="query" type="search" placeholder="اسم المجلة، الموضوع أو الناشر…" autocomplete="off"></span></label>
+          <label><span class="field-label">التخصص العلمي</span><select id="category"><option value="">كل التخصصات</option></select></label>
+          <label><span class="field-label">رسوم النشر</span><select id="fee"><option value="">كل الأنواع</option><option value="free">مجانية بالكامل</option><option value="optional">مسار تقليدي دون APC</option></select></label>
+          <label><span class="field-label">حالة الفرصة</span><select id="status">
+            <option value="">كل الحالات</option>
+            <option value="window">نشر خلال 6 أشهر</option>
+            <option value="urgent">تقديم خلال 30 يومًا</option>
+            <option value="unknown">تاريخ النشر غير معلن</option>
+            <option value="beyond">خارج نافذة 6 أشهر</option>
+            <option value="expired">منتهية أو غير متاحة</option>
+          </select></label>
+          <label><span class="field-label">ترتيب النتائج</span><select id="sort">
+            <option value="priority">الأكثر أولوية</option>
+            <option value="deadline">أقرب أجل للتقديم</option>
+            <option value="publication">أقرب نشر متوقع</option>
+            <option value="new">الأحدث إضافة</option>
+            <option value="journal">اسم المجلة</option>
+          </select></label>
+        </div>
+        <p id="notice" class="notice" role="status"></p>
+      </div>
+
+      <div class="table-view" id="table-view">
+        <div class="table-wrap">
+          <table class="calls-table" id="calls-table">
+            <thead>
+              <tr>
+                <th scope="col">المجلة والناشر</th>
+                <th scope="col">آخر أجل للتقديم</th>
+                <th scope="col">النشر المتوقع</th>
+                <th scope="col">الرسوم</th>
+                <th scope="col">الفهرسة</th>
+                <th scope="col">الحالة</th>
+                <th scope="col"><span class="sr-only">التفاصيل</span></th>
+              </tr>
+            </thead>
+            <tbody id="table-body"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="cards" id="cards" aria-live="polite" hidden></div>
+
+      <div class="data-guidance"><span class="guidance-icon" aria-hidden="true">i</span><p>تواريخ النشر التقديرية بحسب إعلانات المجلات وبيانات DOAJ ولا تعني ضمان القبول. يُنصح بمراجعة شروط الدعوة وتفاصيلها على الموقع الرسمي قبل الإرسال.</p></div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="footer-brand">◈ رادار النشر العلمي</div>
+      <p id="source"></p>
+    </footer>
+  </main>
+
+  <dialog id="detail" class="modal" aria-labelledby="modal-title">
+    <div class="modal-panel">
+      <button id="modal-close" class="modal-close" type="button" aria-label="إغلاق النافذة">✕</button>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </dialog>
+</body>
+</html>
