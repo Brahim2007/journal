@@ -1,6 +1,6 @@
 {
   "updatedAt": "2026-12-16",
-  "sourceNote": "مجلات دولية غير جزائرية. الفهرسة بحسب الناشر أو مصادر التصنيف وليست تحققًا مباشرًا من Scopus Sources. مواعيد الأعداد المعلنة والتقديرات الإحصائية موضحة في كل سجل ولا تضمن نشر البحث. راجع حالة الاستقبال والرسوم قبل الإرسال. أضيفت دعوات أعداد خاصة من صفحات الناشرين. مسار الاشتراك المجاني قد يختلف عن الوصول المفتوح المدفوع. الربع عند توفره للإضافات الجديدة بحسب CiteScore عبر JournalRanks وقد يتفاوت حسب التخصص. الحقول الفارغة تعني عدم تأكيد المعلومة. أضيفت في 2026-12-15 مجلات Scopus مفتوحة الوصول خالية الرسوم باستقبال مستمر (JLIS.it، ALIS، JISTaP، IJISM، IJETHE) وعدد خاص لمجلة JIME. تحديث 2026-12-16: أضيفت دعوات خاصة مؤرخة وفرص استقبال عام مميزة صراحة في publicationNote. فئة optional تعني أن النشر التقليدي متاح دون APC مع خيار الوصول المفتوح المدفوع، وfree تعني عدم رسوم إلزامية بحسب المصادر. التصنيف في السجلات الجديدة وفق SJR 2025 أو CiteScore 2025 عندما ثبت، وليس بالضرورة الربع الرسمي نفسه في Scopus. لم يُعد فحص جميع السجلات القديمة؛ verifiedAt يشير إلى تاريخ المراجعة المتاح لكل سجل. بعض الصفحات التفصيلية لم تُفتح؛ استُخدمت فهارس الناشرين مع التنبيه في السجل. لا يُضمن موعد النشر أو قبول البحث. استُبعدت دعوة Exploring Information-as-Potentiality بعد التحقق من أن آخر أجل للملخص الإلزامي كان 15 أغسطس 2026 وأن موعد مارس 2027 للمدعوين فقط. إضافة تحقق جديدة 2026-12-16: ست دعوات جديدة في التربية والفلسفة والتاريخ والدراسات الاجتماعية منشورة رسميًا مع إثبات عدم وجود رسوم وتحديد مواعيد الصدور قبل يوليو 2027. تواريخ IAFOR تتضمن خطأ مطبعيًا في سنة النشر؛ راجع الملاحظة قبل الاعتماد على التاريخ.",
+  "sourceNote": "تنبيهات:\n• المجلات دولية غير جزائرية.\n• الفهرسة والتصنيف بحسب الناشر أو مصادر التصنيف وليست تحققًا مباشرًا؛ الحقول الفارغة تعني عدم تأكيد المعلومة.\n• free: بلا رسوم إلزامية · optional: مسار تقليدي مجاني مع خيار الوصول المفتوح المدفوع.\n• مواعيد النشر معلنة أو تقديرية ولا تضمن القبول؛ راجع المصدر الرسمي قبل الإرسال.",
   "calls": [
     {
       "openingDate": null,
@@ -2035,7 +2035,12 @@
       "journal": "Studies of Transition States and Societies",
       "publisher": "Tallinn University",
       "topic": "المسارات غير المتكافئة في التعليم: عدم المساواة في التحصيل، الحراك الاجتماعي، أثر إصلاحات التعليم وتدخلات تقليص الفجوات",
-      "categories": ["التعليم", "علم الاجتماع", "العلوم السياسية", "العلوم الاجتماعية"],
+      "categories": [
+        "التعليم",
+        "علم الاجتماع",
+        "العلوم السياسية",
+        "العلوم الاجتماعية"
+      ],
       "feeSource": "https://publications.tlulib.ee/index.php/stss/about",
       "url": "https://publications.tlulib.ee/index.php/stss/announcement/view/16",
       "publicationSource": "https://publications.tlulib.ee/index.php/stss/announcement/view/16",
@@ -2060,7 +2065,11 @@
       "journal": "Nuova Antologia Militare",
       "publisher": "Società Italiana di Storia Militare (SISM)",
       "topic": "تاريخ العصور الوسطى العسكري: المصادر التاريخية والتحليل الاجتماعي والثقافي والسياسي للحروب والمؤسسات العسكرية",
-      "categories": ["التاريخ", "العلوم الإنسانية", "العلوم السياسية"],
+      "categories": [
+        "التاريخ",
+        "العلوم الإنسانية",
+        "العلوم السياسية"
+      ],
       "feeSource": "https://www.nam-sism.org/Opportunities/NAM%20Call%20for%20Papers%202026%20and%202027-1.pdf",
       "url": "https://www.nam-sism.org/Opportunities/NAM%20Call%20for%20Papers%202026%20and%202027-1.pdf",
       "publicationSource": "https://www.nam-sism.org/Opportunities/NAM%20Call%20for%20Papers%202026%20and%202027-1.pdf",
@@ -2085,7 +2094,11 @@
       "journal": "Nuova Antologia Militare",
       "publisher": "Società Italiana di Storia Militare (SISM)",
       "topic": "التاريخ العسكري للعصور القديمة والبيزنطية: المصادر والآثار والتاريخ الاجتماعي والسياسي للمؤسسات العسكرية",
-      "categories": ["التاريخ", "الآثار", "العلوم الإنسانية"],
+      "categories": [
+        "التاريخ",
+        "الآثار",
+        "العلوم الإنسانية"
+      ],
       "feeSource": "https://www.nam-sism.org/Opportunities/NAM%20Call%20for%20Papers%202026%20and%202027-1.pdf",
       "url": "https://www.nam-sism.org/Opportunities/NAM%20Call%20for%20Papers%202026%20and%202027-1.pdf",
       "publicationSource": "https://www.nam-sism.org/Opportunities/NAM%20Call%20for%20Papers%202026%20and%202027-1.pdf",
@@ -2110,7 +2123,11 @@
       "journal": "IAFOR Journal of Education",
       "publisher": "The International Academic Forum (IAFOR)",
       "topic": "تعلم اللغات في التعليم: مناهج تدريس اللغات وتقويمها والتقنيات التعليمية والسياسات والممارسات اللغوية",
-      "categories": ["التعليم", "اللغويات", "العلوم الإنسانية"],
+      "categories": [
+        "التعليم",
+        "اللغويات",
+        "العلوم الإنسانية"
+      ],
       "feeSource": "https://iafor.org/journal/iafor-journal-of-education/",
       "url": "https://iafor.org/journal/iafor-journal-of-education/",
       "publicationSource": "https://iafor.org/journal/iafor-journal-of-education/",
@@ -2135,7 +2152,12 @@
       "journal": "RUDN Journal of Philosophy",
       "publisher": "RUDN University",
       "topic": "قضايا الفكر الأخلاقي المعاصر: أخلاقيات الذكاء الاصطناعي والرقمنة، الأخلاق المهنية، التربية والفضائل، الأخلاقيات الحيوية",
-      "categories": ["الفلسفة", "الأخلاق", "الذكاء الاصطناعي", "التعليم"],
+      "categories": [
+        "الفلسفة",
+        "الأخلاق",
+        "الذكاء الاصطناعي",
+        "التعليم"
+      ],
       "feeSource": "https://journals.rudn.ru/philosophy/about/editorialPolicies",
       "url": "https://journals.rudn.ru/philosophy/announcement/view/629",
       "publicationSource": "https://journals.rudn.ru/philosophy/announcement/view/629",
@@ -2160,7 +2182,11 @@
       "journal": "RUDN Journal of Philosophy",
       "publisher": "RUDN University",
       "topic": "مئة عام على كتاب الوجود والزمان لمارتن هايدغر: الظاهراتية والهرمينوطيقا والوجودية وتاريخ الفلسفة وتلقي النص",
-      "categories": ["الفلسفة", "العلوم الإنسانية", "التاريخ"],
+      "categories": [
+        "الفلسفة",
+        "العلوم الإنسانية",
+        "التاريخ"
+      ],
       "feeSource": "https://journals.rudn.ru/philosophy/about/editorialPolicies",
       "url": "https://journals.rudn.ru/philosophy/announcement/view/629",
       "publicationSource": "https://journals.rudn.ru/philosophy/announcement/view/629",

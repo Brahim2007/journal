@@ -249,7 +249,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .guidance-icon { display: grid; place-items: center; flex-shrink: 0; width: 21px; height: 21px; border: 1px solid var(--line-strong); border-radius: 50%; font: 700 13px Georgia, serif; color: var(--accent); }
 .data-guidance p { margin: 0; font-size: 14px; line-height: 1.9; }
 .site-footer { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; column-gap: 20px; row-gap: 6px; margin-top: 36px; padding: 22px 0 34px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; line-height: 1.85; }
-.site-footer p { margin: 0; }
+.site-footer p { margin: 0; flex-basis: 100%; white-space: pre-line; font-size: 13.5px; line-height: 1.9; }
 .footer-brand { color: var(--ink-soft); font-weight: 700; }
 
 /* View switch */
