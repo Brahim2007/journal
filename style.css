@@ -210,7 +210,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .key-date-value { display: block; margin-top: 5px; color: var(--ink); font-size: 18px; font-weight: 700; line-height: 1.45; overflow-wrap: anywhere; }
 .key-date-deadline .key-date-value { color: var(--accent); }
 .key-date-undated .key-date-value { color: var(--muted); font-size: 16px; }
-.key-date-hint { display: block; margin-top: 5px; color: var(--muted); font-size: 13px; line-height: 1.5; }
+.key-date-hint { display: block; margin-top: 5px; color: var(--muted); font-size: 13px; line-height: 1.5; overflow-wrap: anywhere; }
 
 .meta-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
 .meta-item { display: flex; flex-direction: column; gap: 3px; min-width: 0; padding: 10px 12px; border-radius: 11px; background: var(--surface-2); border: 1px solid transparent; }
@@ -284,6 +284,9 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .row-date { display: block; font-weight: 700; color: var(--ink); font-size: 15px; }
 .cell-deadline .row-date { color: var(--accent); }
 .row-hint { display: block; margin-top: 2px; color: var(--muted); font-size: 13px; }
+.cell-deadline { white-space: normal; }
+.cell-deadline .row-date { white-space: nowrap; }
+.cell-deadline .row-hint { max-width: 240px; overflow-wrap: anywhere; }
 .fee-pill { display: inline-flex; padding: 4px 9px; border-radius: 999px; background: var(--accent-soft); color: var(--accent-deep); font-size: 13px; font-weight: 700; white-space: nowrap; }
 .cell-indexing { max-width: 220px; color: var(--ink-soft); font-size: 14px; line-height: 1.7; }
 .indexing-logo { display: block; height: 30px; width: auto; max-width: 120px; object-fit: contain; }
