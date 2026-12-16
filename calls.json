@@ -33,7 +33,7 @@
       "submissionMode": "rolling",
       "submissionNote": "تستقبل المجلة الأبحاث طوال السنة دون موعد إغلاق عام؛ القبول والتحكيم يحددان العدد.",
       "submissionSource": "https://jios.foi.hr/index.php/jios/about",
-      "submissionVerifiedAt": "2026-12-16"
+      "submissionReviewedAt": "2026-12-16"
     },
     {
       "openingDate": null,
@@ -67,7 +67,7 @@
       "submissionMode": "general",
       "submissionNote": "مقالات اعتيادية؛ لم أجد في صفحة المجلة تاريخ إغلاق عام للتقديم.",
       "submissionSource": "https://brill.com/jie",
-      "submissionVerifiedAt": "2026-12-16"
+      "submissionReviewedAt": "2026-12-16"
     },
     {
       "openingDate": null,
@@ -99,7 +99,7 @@
       "submissionMode": "general",
       "submissionNote": "التقديم للمقالات الاعتيادية؛ لا يظهر موعد إغلاق عام في تعليمات المجلة، وتُحدد أعداد النشر بعد التحكيم.",
       "submissionSource": "https://journals.library.ualberta.ca/eblip/index.php/EBLIP/about",
-      "submissionVerifiedAt": "2026-12-16"
+      "submissionReviewedAt": "2026-12-16"
     },
     {
       "openingDate": null,
@@ -132,7 +132,7 @@
       "submissionMode": "rolling",
       "submissionNote": "تقبل المقالات البحثية والخبرات التطبيقية طوال السنة؛ المقالات المراجعية تتطلب التواصل مسبقًا.",
       "submissionSource": "https://jcom.sissa.it/submissions/",
-      "submissionVerifiedAt": "2026-12-16"
+      "submissionReviewedAt": "2026-12-16"
     },
     {
       "openingDate": null,
@@ -165,7 +165,7 @@
       "submissionMode": "rolling",
       "submissionNote": "دعوة دائمة لاستقبال المساهمات؛ لم تُعلن نهاية موحدة للتقديم العام.",
       "submissionSource": "https://janusonline.autonoma.pt/en/call-for-papers/",
-      "submissionVerifiedAt": "2026-12-16"
+      "submissionReviewedAt": "2026-12-16"
     },
     {
       "openingDate": null,
@@ -198,7 +198,7 @@
       "submissionMode": "rolling",
       "submissionNote": "النشر والتقديم بنظام التدفق المستمر، ولا يوجد موعد إغلاق عام للمقالات.",
       "submissionSource": "https://revistas.usp.br/ra/en/about/submissions",
-      "submissionVerifiedAt": "2026-12-16"
+      "submissionReviewedAt": "2026-12-16"
     },
     {
       "openingDate": null,
@@ -232,7 +232,7 @@
       "submissionMode": "general",
       "submissionNote": "المجلة ترحب بالمقالات الأصلية في الفلسفة؛ لم يُعلن آخر موعد موحد للتقديم العادي.",
       "submissionSource": "https://www.jesp.org/",
-      "submissionVerifiedAt": "2026-12-16"
+      "submissionReviewedAt": "2026-12-16"
     },
     {
       "openingDate": null,
@@ -264,7 +264,7 @@
       "submissionMode": "rolling",
       "submissionNote": "التقديم باقٍ مفتوحًا حتى عطلة نهاية العام، لكن القرارات التحريرية تتأخر إلى ما بعدها؛ لا آخر أجل عام.",
       "submissionSource": "https://cjir.iir.cz/index.php/cjir/announcement/view/26",
-      "submissionVerifiedAt": "2026-12-16"
+      "submissionReviewedAt": "2026-12-16"
     },
     {
       "openingDate": null,
@@ -297,7 +297,7 @@
       "submissionMode": "general",
       "submissionNote": "ترسل المقالات عبر المنصة؛ لا يظهر آخر أجل عام محدد للمقالات الاعتيادية.",
       "submissionSource": "https://cjssp.uni-corvinus.hu/index.php/cjssp/about/submissions",
-      "submissionVerifiedAt": "2026-12-16"
+      "submissionReviewedAt": "2026-12-16"
     },
     {
       "openingDate": null,
@@ -359,7 +359,7 @@
       "submissionMode": "quota",
       "submissionNote": "يفتح التقديم لعدد يونيو في 5 يناير 2027، ويغلق تلقائيًا بمجرد اكتمال الحصة دون تاريخ ثابت.",
       "submissionSource": "https://dergipark.org.tr/tr/pub/hid/announcements/2297",
-      "submissionVerifiedAt": "2026-12-16"
+      "submissionReviewedAt": "2026-12-16"
     },
     {
       "openingDate": "2027-01-15",
@@ -392,7 +392,7 @@
       "submissionMode": "windows",
       "submissionNote": "العدد الخاص بالإنجليزية: جولتان تفتحان 15 يناير و15 يوليو 2027؛ لم يعلن تاريخ نهاية كل جولة صراحة.",
       "submissionSource": "https://dergipark.org.tr/en/pub/cuid/about-journal",
-      "submissionVerifiedAt": "2026-12-16"
+      "submissionReviewedAt": "2026-12-16"
     },
     {
       "openingDate": null,
@@ -425,7 +425,7 @@
       "submissionMode": "general",
       "submissionNote": "تستقبل المجلة الأبحاث الاعتيادية عبر نظام الإرسال دون موعد إغلاق عام منشور.",
       "submissionSource": "https://firstmonday.org/ojs/index.php/fm/about/submissions",
-      "submissionVerifiedAt": "2026-12-16"
+      "submissionReviewedAt": "2026-12-16"
     },
     {
       "openingDate": "2026-09-01",
@@ -1380,7 +1380,7 @@
       "submissionMode": "rolling",
       "submissionNote": "التقديم مستمر. وصول المقال قبل 31 ديسمبر 2026 يؤهله للنظر ابتداءً من عدد مايو 2027؛ هذا موعد فرز للأعداد وليس إغلاقًا للمنصة.",
       "submissionSource": "https://jlis.it/index.php/jlis/about",
-      "submissionVerifiedAt": "2026-12-16"
+      "submissionReviewedAt": "2026-12-16"
     },
     {
       "openingDate": null,
@@ -1413,7 +1413,7 @@
       "submissionMode": "general",
       "submissionNote": "التقديم الإلكتروني للأبحاث الاعتيادية متاح وفق تعليمات المؤلفين؛ لم تعلن المجلة موعد غلق شاملًا.",
       "submissionSource": "https://or.niscpr.res.in/index.php/ALIS/about/submissions",
-      "submissionVerifiedAt": "2026-12-16"
+      "submissionReviewedAt": "2026-12-16"
     },
     {
       "openingDate": null,
@@ -1446,7 +1446,7 @@
       "submissionMode": "general",
       "submissionNote": "مقالة اعتيادية؛ لم أجد موعد إغلاق عام مؤرخًا في المصادر المتاحة؛ تحقق من بوابة الإرسال قبل التقديم.",
       "submissionSource": "https://www.jistap.org/",
-      "submissionVerifiedAt": "2026-12-16"
+      "submissionReviewedAt": "2026-12-16"
     },
     {
       "openingDate": null,
@@ -1479,7 +1479,7 @@
       "submissionMode": "general",
       "submissionNote": "مقالة اعتيادية؛ لم أتمكن من توثيق موعد إغلاق عام من بوابة المجلة أثناء هذه المراجعة.",
       "submissionSource": "https://ijism.isc.ac/index.php/ijism",
-      "submissionVerifiedAt": "2026-12-16"
+      "submissionReviewedAt": "2026-12-16"
     },
     {
       "openingDate": null,
@@ -1511,7 +1511,7 @@
       "submissionMode": "general",
       "submissionNote": "المسار الاعتيادي لإرسال الأبحاث؛ لم يُذكر موعد إغلاق موحد على صفحة المجلة العامة.",
       "submissionSource": "https://educationaltechnologyjournal.springeropen.com/",
-      "submissionVerifiedAt": "2026-12-16"
+      "submissionReviewedAt": "2026-12-16"
     },
     {
       "openingDate": "2026-10-22",
@@ -1859,7 +1859,7 @@
       "submissionMode": "general",
       "submissionNote": "تقديم المقالات الاعتيادية وفق تعليمات المجلة؛ لم يظهر تاريخ إغلاق عام موثق، وتعذر فتح صفحة التقديم مباشرة وقت الفحص.",
       "submissionSource": "https://publicera.kb.se/ir/about/submissions",
-      "submissionVerifiedAt": "2026-12-16"
+      "submissionReviewedAt": "2026-12-16"
     },
     {
       "openingDate": null,
@@ -1892,7 +1892,7 @@
       "submissionMode": "general",
       "submissionNote": "تقبل المجلة المساهمات الاعتيادية عبر بوابتها؛ لم يعلن موعد إغلاق موحد.",
       "submissionSource": "https://liberquarterly.eu/submission-information",
-      "submissionVerifiedAt": "2026-12-16"
+      "submissionReviewedAt": "2026-12-16"
     },
     {
       "openingDate": null,
@@ -1925,7 +1925,7 @@
       "submissionMode": "general",
       "submissionNote": "بوابة إرسال المقالات البحثية متاحة دون إعلان موعد إغلاق عام.",
       "submissionSource": "https://openjournals.neu.edu/dhq/home/about/submissions",
-      "submissionVerifiedAt": "2026-12-16"
+      "submissionReviewedAt": "2026-12-16"
     },
     {
       "openingDate": null,
@@ -1957,7 +1957,7 @@
       "submissionMode": "general",
       "submissionNote": "تستقبل المجلة الأبحاث والأوراق التطبيقية عبر بوابة الإرسال؛ لا موعد غلق عام معلن.",
       "submissionSource": "https://jl4d.org/index.php/ejl4d/about/submissions",
-      "submissionVerifiedAt": "2026-12-16"
+      "submissionReviewedAt": "2026-12-16"
     },
     {
       "openingDate": null,
@@ -1989,7 +1989,7 @@
       "submissionMode": "general",
       "submissionNote": "مقالات اعتيادية؛ لا آخر أجل موحد معلن على صفحة الناشر، وتُراجع نافذة التقديم داخل موقع المجلة.",
       "submissionSource": "https://icde.org/open-praxis/",
-      "submissionVerifiedAt": "2026-12-16"
+      "submissionReviewedAt": "2026-12-16"
     },
     {
       "openingDate": null,
@@ -2020,7 +2020,7 @@
       "submissionMode": "general",
       "submissionNote": "التقديم للمقالات العادية عبر المنصة، ولا موعد عام محدد للإغلاق؛ مواعيد الأعداد الخاصة تختلف.",
       "submissionSource": "https://jldhe.aldinhe.ac.uk/publish-with-us/submission-guidelines/",
-      "submissionVerifiedAt": "2026-12-16"
+      "submissionReviewedAt": "2026-12-16"
     },
     {
       "openingDate": null,
@@ -2052,7 +2052,7 @@
       "submissionMode": "general",
       "submissionNote": "بوابة التقديم للمقالات الاعتيادية مفتوحة، ولا يظهر آخر موعد عام في إرشادات التقديم؛ الأعداد الخاصة لها مواعيد مستقلة.",
       "submissionSource": "https://www.irrodl.org/index.php/irrodl/about/submissions",
-      "submissionVerifiedAt": "2026-12-16"
+      "submissionReviewedAt": "2026-12-16"
     },
     {
       "openingDate": null,
@@ -2114,7 +2114,7 @@
       "submissionMode": "windows",
       "submissionNote": "الفترة المعلنة من 1 يناير إلى 1 مارس 2027؛ قد تغلق المنصة قبل 1 مارس عند امتلاء الحصة.",
       "submissionSource": "https://dergipark.org.tr/en/pub/juhis",
-      "submissionVerifiedAt": "2026-12-16"
+      "submissionReviewedAt": "2026-12-16"
     },
     {
       "openingDate": null,
