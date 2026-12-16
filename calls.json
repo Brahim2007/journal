@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "sourceNote": "تنبيهات:\n• الفهرسة والتصنيف بحسب الناشر أو مصادر التصنيف وليست تحققًا مباشرًا؛ الحقول الفارغة تعني عدم تأكيد المعلومة.\n• free: بلا رسوم إلزامية · optional: مسار تقليدي مجاني مع خيار الوصول المفتوح المدفوع.\n• مواعيد النشر معلنة أو تقديرية ولا تضمن القبول؛ راجع المصدر الرسمي قبل الإرسال.\nمراجعة المواعيد 16 ديسمبر 2026: ميّزنا الاستقبال المستمر، والمقالات العادية بلا أجل عام، والإغلاق بحصص، وجولات التقديم. تاريخ 31 ديسمبر لمجلة JLIS.it حدّ إحالة للعدد وليس إغلاقًا عامًا. بعض المصادر لم يُتح الوصول المباشر إليها؛ تسجل ملاحظة عدم التأكد دون اختراع موعد.\n• أضيفت 24 دعوة من CFP Harvester بتاريخ 16 ديسمبر 2026 بحالة pending مع تاريخ نشر غير معلوم، وفهرسة ورسوم غير محققتين؛ لا تدخل ضمن الفرص المؤكدة حتى اكتمال التحقق.",
   "calls": [
     {
@@ -3237,6 +3237,43 @@
       "callTitle": "Who Cares? Inequality, Responsibility and the Future of Social Care",
       "sourceIndex": 53,
       "sourceFile": "cfp-2026-12-16-19-56.json"
+    },
+    {
+      "openingDate": null,
+      "abstractDeadline": null,
+      "deadline": null,
+      "deadlineMonth": null,
+      "abstractRequired": false,
+      "feeType": "free",
+      "feeNote": "المجلة مجانية بالكامل؛ تؤكد سياسة الناشر الرسمية عدم فرض رسوم تقديم أو معالجة أو نشر على المؤلفين.",
+      "indexing": "Scopus وDOAJ وLISA وEBSCO LISTA وTR Dizin بحسب موقع المجلة الرسمي؛ لم تُراجع حالة التغطية مباشرة في Scopus Sources.",
+      "quartile": "",
+      "status": "pending",
+      "verifiedAt": null,
+      "addedAt": "2026-12-17",
+      "publicationDate": null,
+      "publicationMonth": null,
+      "id": "cfp-bilgi-dunyasi-rolling-20261217",
+      "journal": "Bilgi Dünyası (Information World)",
+      "publisher": "Üniversite ve Araştırma Kütüphanecileri Derneği (ÜNAK)",
+      "topic": "استقبال اعتيادي لأبحاث المكتبات والمعلومات والأرشيف وإدارة الوثائق والذاكرة المؤسسية وتنظيم المعرفة والبحث المعلوماتي؛ مقالات أصلية ومراجعات ودراسات حالة",
+      "categories": [
+        "المكتبات والمعلومات",
+        "الأرشيف وإدارة الوثائق",
+        "تنظيم المعرفة",
+        "العلوم الاجتماعية"
+      ],
+      "feeSource": "https://bd.org.tr/en/about/index",
+      "url": "https://bd.org.tr/en/about/submissions",
+      "publicationSource": "https://bd.org.tr/en/authorGuidelines/index",
+      "publicationNote": "وفق سياسة المجلة الرسمية، أصبح النشر مستمرًا منذ عام 2026؛ تُنشر المقالات بعد استكمال المراجعة والتحرير. يذكر دليل المؤلف فحصًا أوليًا خلال 2–4 أسابيع وتحكيمًا خلال 1–4 أشهر، لكنها ليست متوسطًا موثقًا وشاملًا من الإرسال إلى النشر ولا تتضمن بالضرورة زمن التنقيحات؛ لذلك تاريخ النشر غير محدد ولم تُمنح الدعوة حالة verified رغم تأكيد مجانية النشر والفهرسة من مصدر المجلة.",
+      "submissionMode": "general",
+      "submissionNote": "استقبال المقالات العادية بلا موعد إغلاق عام منشور. التاريخ 27 أغسطس 2027 الذي سجله CFP Harvester مأخوذ من موقع تجميعي ولا يؤكد موعد إغلاق من الناشر.",
+      "submissionSource": "https://bd.org.tr/en/about/submissions",
+      "submissionReviewedAt": "2026-12-17",
+      "callTitle": "استقبال المقالات البحثية والمراجعات ودراسات الحالة في Bilgi Dünyası",
+      "sourceIndex": 20,
+      "sourceFile": "cfp-2026-12-16-21-09.json"
     }
   ]
 }
