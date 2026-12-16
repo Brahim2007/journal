@@ -263,7 +263,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .table-view { overflow: hidden; border-radius: 18px; }
 
 /* Table view */
-.table-wrap { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; box-shadow: var(--shadow); overflow-x: auto; }
+.table-wrap { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; box-shadow: var(--shadow); overflow-x: auto; contain: paint; }
 .calls-table { width: 100%; border-collapse: collapse; table-layout: fixed; min-width: 820px; }
 .calls-table thead th { text-align: right; padding: 12px 14px; background: var(--surface-2); border-bottom: 1px solid var(--line); color: var(--muted); font-size: 14px; font-weight: 700; white-space: normal; }
 .calls-table th:nth-child(1) { width: 27%; }
