@@ -9,6 +9,7 @@ let data = null;
 let loading = false;
 let currentResults = [];
 let viewMode = 'table';
+const selectedCategories = new Set();
 
 function today() {
   const d = new Date();
@@ -399,6 +400,50 @@ function normalizeSearch(value) {
   return value.toLowerCase().replace(/[ـً-ْ]/g, '').replace(/[إأآ]/g, 'ا');
 }
 
+function updateCategoryUI() {
+  const count = selectedCategories.size;
+  $('category-toggle-text').textContent = count === 0
+    ? 'كل التخصصات'
+    : count === 1
+      ? [...selectedCategories][0]
+      : countFormatter.format(count) + ' تخصصات مختارة';
+  $('category-toggle').classList.toggle('has-value', count > 0);
+  $('category-clear').hidden = count === 0;
+}
+
+function setupCategoryFilter() {
+  const toggle = $('category-toggle');
+  const panel = $('category-panel');
+  const setOpen = open => {
+    panel.hidden = !open;
+    toggle.setAttribute('aria-expanded', String(open));
+  };
+  toggle.addEventListener('click', () => setOpen(panel.hidden));
+  document.addEventListener('click', event => {
+    if (!panel.hidden && !event.target.closest('#category-select')) setOpen(false);
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && !panel.hidden) {
+      setOpen(false);
+      toggle.focus();
+    }
+  });
+  $('category-options').addEventListener('change', event => {
+    const box = event.target.closest('input[type="checkbox"]');
+    if (!box) return;
+    if (box.checked) selectedCategories.add(box.value);
+    else selectedCategories.delete(box.value);
+    updateCategoryUI();
+    render();
+  });
+  $('category-clear').addEventListener('click', () => {
+    selectedCategories.clear();
+    for (const box of $('category-options').querySelectorAll('input[type="checkbox"]')) box.checked = false;
+    updateCategoryUI();
+    render();
+  });
+}
+
 function render() {
   if (!data) return;
   const now = today();
@@ -410,7 +455,6 @@ function render() {
   $('unknown').textContent = countFormatter.format(entries.filter(x => x.s.unknownPub && !x.s.inactive && !x.s.deadlineExpired).length);
 
   const q = normalizeSearch($('query').value.trim());
-  const cat = $('category').value;
   const fee = $('fee').value;
   const status = $('status').value;
   const sort = $('sort').value;
@@ -428,7 +472,7 @@ function render() {
       ].filter(Boolean).join(' ');
       if (!normalizeSearch(haystack).includes(q)) return false;
     }
-    if (cat && !(c.categories || []).includes(cat)) return false;
+    if (selectedCategories.size && !(c.categories || []).some(cat => selectedCategories.has(cat))) return false;
     if (fee && c.feeType !== fee) return false;
     if (status === 'window' && s.bucket !== 'window') return false;
     if (status === 'urgent' && !s.urgent) return false;
